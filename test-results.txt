@@ -1,0 +1,116 @@
+
+> database-studio@1.0.0 test
+> node --test tests/core.test.mjs
+
+TAP version 13
+# (node:824) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQL lab: SELECT
+ok 1 - SQL lab: SELECT
+  ---
+  duration_ms: 1.530991
+  type: 'test'
+  ...
+# Subtest: SQL lab: WHERE
+ok 2 - SQL lab: WHERE
+  ---
+  duration_ms: 0.357117
+  type: 'test'
+  ...
+# Subtest: SQL lab: ORDER BY
+ok 3 - SQL lab: ORDER BY
+  ---
+  duration_ms: 0.276458
+  type: 'test'
+  ...
+# Subtest: SQL lab: COUNT
+ok 4 - SQL lab: COUNT
+  ---
+  duration_ms: 0.318731
+  type: 'test'
+  ...
+# Subtest: SQL lab: JOIN
+ok 5 - SQL lab: JOIN
+  ---
+  duration_ms: 0.286443
+  type: 'test'
+  ...
+# Subtest: SQL lab: GROUP BY
+ok 6 - SQL lab: GROUP BY
+  ---
+  duration_ms: 0.282137
+  type: 'test'
+  ...
+# Subtest: SQL lab: HAVING
+ok 7 - SQL lab: HAVING
+  ---
+  duration_ms: 0.300094
+  type: 'test'
+  ...
+# Subtest: SQL lab: SUBQUERY
+ok 8 - SQL lab: SUBQUERY
+  ---
+  duration_ms: 0.262197
+  type: 'test'
+  ...
+# Subtest: SQL lab: VIEW
+ok 9 - SQL lab: VIEW
+  ---
+  duration_ms: 0.523062
+  type: 'test'
+  ...
+# Subtest: SQL lab: CTE
+ok 10 - SQL lab: CTE
+  ---
+  duration_ms: 0.543583
+  type: 'test'
+  ...
+# Subtest: SQL lab: WINDOW
+ok 11 - SQL lab: WINDOW
+  ---
+  duration_ms: 0.5963
+  type: 'test'
+  ...
+# Subtest: DDL/DML sequence
+ok 12 - DDL/DML sequence
+  ---
+  duration_ms: 0.365499
+  type: 'test'
+  ...
+# Subtest: foreign key enforced
+ok 13 - foreign key enforced
+  ---
+  duration_ms: 0.457466
+  type: 'test'
+  ...
+# Subtest: schema introspection
+ok 14 - schema introspection
+  ---
+  duration_ms: 0.702017
+  type: 'test'
+  ...
+# Subtest: SQL escaping
+ok 15 - SQL escaping
+  ---
+  duration_ms: 0.138535
+  type: 'test'
+  ...
+# Subtest: CSV escaping and spreadsheet formula mitigation
+ok 16 - CSV escaping and spreadsheet formula mitigation
+  ---
+  duration_ms: 0.222629
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 67.034769
+
+WASM dependency install: unavailable (npm registry DNS EAI_AGAIN).
+Production build: not executed.
+Browser navigation: blocked by administrator.

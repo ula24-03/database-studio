@@ -1,0 +1,1 @@
+{"name":"database-studio","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/core.test.mjs","test:wasm":"node --test tests/wasm.test.mjs","build":"node scripts/build.mjs","dev":"node scripts/server.mjs"},"dependencies":{"sql.js":"1.13.0"},"engines":{"node":">=22"}}
