@@ -6,3 +6,11 @@ test('foreign key enforced',()=>{const d=db();assert.throws(()=>d.exec('INSERT I
 test('schema introspection',()=>{const d=db();const adapter={exec(sql){const st=d.prepare(sql);const rows=st.all();return [{values:rows.map(Object.values)}];}};const tables=schema(adapter);assert.equal(tables.length,3);assert.equal(tables.find(t=>t.name==='enrollments').foreignKeys.length,2);d.close();});
 test('SQL escaping',()=>{assert.equal(quoteIdent('a"b'),'"a""b"');assert.equal(sqlLiteral("O'Neil"),"'O''Neil'");});
 test('CSV escaping and spreadsheet formula mitigation',()=>assert.equal(toCSV({columns:['a'],values:[['=1+2'],['x"y'],[null],[-2]]}),'"a"\r\n"\'=1+2"\r\n"x""y"\r\n""\r\n"-2"'));
+
+test('schema retains user tables starting with sqlite followed by a letter', () => {
+    const d = db();
+    d.exec('CREATE TABLE sqliteXnotes(id INTEGER)');
+    const adapter = {exec(sql) { return [{values: d.prepare(sql).all().map(Object.values)}]; }};
+    assert.ok(schema(adapter).some(table => table.name === 'sqliteXnotes'));
+    d.close();
+});
